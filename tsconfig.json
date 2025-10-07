@@ -1,0 +1,24 @@
+{
+  "compilerOptions": {
+    /* Build Options */
+    "target": "ESNext",
+    "module": "ESNext",
+    "outDir": "dist",
+    "declaration": true, // ESSENTIAL: Generates .d.ts files
+    "sourceMap": true,
+
+    /* Interoperability */
+    "moduleResolution": "node",
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+
+    /* Type Checking */
+    "strict": true,
+    "skipLibCheck": true,
+
+    /* Project Structure */
+    "rootDir": "src"
+  },
+  "include": ["src"], // Tells TypeScript to only look at files in the src folder
+  "exclude": ["node_modules", "dist"]
+}

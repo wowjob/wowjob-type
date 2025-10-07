@@ -1,0 +1,51 @@
+{
+  "name": "@wowjob/type",
+  "version": "0.0.0",
+  "description": "Shared TypeScript types and interfaces for the WowJob.ai ecosystem.",
+  "author": "Marian Zburlea (https://github.com/marianzburlea)",
+  "license": "MIT",
+  "homepage": "https://github.com/wowjob/wowjob-type#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wowjob/wowjob-type.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wowjob/wowjob-type/issues"
+  },
+  "keywords": [
+    "wowjob",
+    "types",
+    "typescript",
+    "interfaces",
+    "design-system"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "scripts": {
+    "clean": "rm -rf dist",
+    "build": "bun run clean && tsc --project tsconfig.json"
+  },
+  "devDependencies": {
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/git": "^10.0.1",
+    "semantic-release": "^24.2.9",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@wowjob/css": "latest"
+  }
+}
