@@ -1,6 +1,6 @@
 {
   "name": "@wowjob/type",
-  "version": "0.0.1",
+  "version": "0.0.3",
   "description": "Shared TypeScript types and interfaces for the WowJob.ai ecosystem.",
   "author": "Marian Zburlea (https://github.com/marianzburlea)",
   "license": "MIT",
